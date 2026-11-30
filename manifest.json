@@ -1,0 +1,18 @@
+{
+  "name": "Mar y Julia, detectives",
+  "short_name": "Mar y Julia",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101016",
+  "theme_color": "#101016",
+  "description": "Investiga el misterio de la mansión.",
+  "icons": [
+    {
+      "src": "/images/icon-paula-hugo.jpg?v=20261130",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

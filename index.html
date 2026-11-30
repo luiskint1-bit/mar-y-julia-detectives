@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101016">
+  <meta name="description" content="Mar y Julia, detectives: investiga el misterio de la mansión.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Mar y Julia">
+  <link rel="apple-touch-icon" sizes="512x512" href="/images/icon-paula-hugo.jpg?v=20261130">
+  <link rel="icon" type="image/jpeg" href="/images/icon-paula-hugo.jpg?v=20261130">
+  <link rel="manifest" href="/manifest.json">
+  <title>Mar y Julia, detectives | Misterios de la Mansión</title>
+  <link rel="preload" as="image" href="/images/luna-negra-studios.png" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <audio id="background-music" src="audio/tema-principal.mpeg" preload="none" autoplay loop playsinline></audio>
+  <audio id="investigation-music" src="audio/tema-investigacion.mpeg" preload="none" loop playsinline></audio>
+  <button id="music-toggle" class="music-toggle" type="button" aria-pressed="false" aria-label="Activar música" title="Activar música">♫ <span>ACTIVAR MÚSICA</span></button>
+  <button id="exit-game" class="exit-game" type="button" aria-label="Salir del juego" title="Salir del juego" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8v8.1M6.1 5.9a8.2 8.2 0 1 0 11.8 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <main id="game">
+    <section id="screen" class="screen" aria-live="polite" aria-busy="true"></section>
+  </main>
+  <script src="js/story.js"></script>
+  <script src="js/mansion.js"></script>
+  <script src="js/investigation.js"></script>
+  <script src="js/dossier.js"></script>
+  <script src="js/suspects.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/audio.js"></script>
+</body>
+</html>
